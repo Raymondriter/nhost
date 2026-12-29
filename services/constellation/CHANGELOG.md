@@ -1,3 +1,9 @@
+## [constellation@0.9.2] - 2026-12-29
+
+### 🐛 Bug Fixes
+
+- *(constellation)* Qualify non-public function roots (#5651)
+
 ## [constellation@0.9.1] - 2026-12-24
 
 ### 🐛 Bug Fixes
